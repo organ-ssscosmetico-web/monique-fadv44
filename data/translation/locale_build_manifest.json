@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "pages": {
+    "citizenship.html": {
+      "fingerprint": "2c2398543524df4c27885fe99e33f2d9daca9a361622763816850805cb830f2a",
+      "outputs": {
+        "pt": "6237957c18b55730294287d3f8e67958473e2d7e1288f3b94ca60166e30a4f42",
+        "es": "e5a19f156093fb166aed7aa31b81bd096c42369357501393653a4cf37ef8a3bc",
+        "fr": "3cdff01dd99f2a0c0506ce78ed20274601664ab193e670d4fbdb99cba6d3b1fa"
+      },
+      "manual_conflicts": []
+    },
+    "civil-law.html": {
+      "fingerprint": "ff5e3a3e37e2a79719e86eb4ca1e527f40f94c3f1a8e64e17141b9c05bfee99a",
+      "outputs": {
+        "pt": "148c8970886b397a5fb0de66a29df5bec6849623abe7b1b7dd8c16697bf05242",
+        "es": "06b12be15df37a97d4b3852c287ef3089d4e651d24850e82c8abebb684aa38ae",
+        "fr": "441daff82fe0d22e7357109bb93d4a24dc75ae2c0e8802f1d899d1caef8bdc6e"
+      },
+      "manual_conflicts": []
+    },
+    "family-law.html": {
+      "fingerprint": "c44f08f79f227a767506985cd8e642c2ebe4c4de280747198e53d7c0aa2b781a",
+      "outputs": {
+        "pt": "f8b39a80cc1552062651155dec3c62840d625a99813498187727f7ab7179b970",
+        "es": "2757834ab84fb558a9ba8376c369a6422bdc0551feda6f103595ce75a3ced416",
+        "fr": "571ad977f673fbfb980f243aad02c0c04f75129afb2e156cf82dcc5ea63d1ac4"
+      },
+      "manual_conflicts": []
+    },
+    "for-australians.html": {
+      "fingerprint": "766e9a5261c03ce0dfb88c47258b4525701eb0866183c5ed6c1caaecaf621d4c",
+      "outputs": {
+        "pt": "8e15fa832a2b1c2e41a0cdd83f5c3a9368947dbcacddbedfa6f8f48ef3b33ea2",
+        "es": "1133aaaed83a33ff986d0c2c4eac51f10840a05060f63b07975b3227eab832f1",
+        "fr": "8b3114694f77e6465360f32f05f84f8e19c8fedd3741b5dd8651bc5d06189ba5"
+      },
+      "manual_conflicts": []
+    },
+    "for-canadians.html": {
+      "fingerprint": "78a10cccc04c8fe6524947cd0d7f23454d50239452a8e3e0db975439c84dadbb",
+      "outputs": {
+        "pt": "4ab314266dab31899ef92337ea6d96b4701817ff4b19ab77e4a3cf25f1d58c34",
+        "es": "86bca1e62cc8517a8dd3f7b39c152c50a10024a22ece0eba3189effa50a18d9d",
+        "fr": "4a20e087036a3a21968f82d40ff7386a6b2292c394a5c22584bb86015bf38bec"
+      },
+      "manual_conflicts": []
+    },
+    "for-eu-citizens.html": {
+      "fingerprint": "8fcffaf1fb02cd293e1ed57c4fc9f7aebc575ac871a329ed93b21dd41fd598c8",
+      "outputs": {
+        "pt": "1667fe2b38f07c5a2f8589d84d77dab0d198040a948b93c7dd1c0e015e8d3149",
+        "es": "fd524e3ff6b79f986deb8b3b5c6ea037d56da9919091dcf33c7dcace5c83f98b",
+        "fr": "cfc9fedf0a4b4e391a0a4229ec3821498d9f70f740a1f86ac1c12655ee61f6bb"
+      },
+      "manual_conflicts": []
+    },
+    "for-uk-citizens.html": {
+      "fingerprint": "64440cd98679b230989367eeb427745d6e107fed1c8f671626d159d2c28e6244",
+      "outputs": {
+        "pt": "418d1b1787471701f013524e85aefc47ce4fff6fe2220b347cb9df41a56f413e",
+        "es": "1356f2deca24c4defc0a59aa91351701583ff00def523d5a04c9b8d8fc0730d1",
+        "fr": "7759b804c4837b1bbda800540b33ecaf8adb1d2fb85bd44d8f0c4cbafc2297dc"
+      },
+      "manual_conflicts": []
+    },
+    "for-us-citizens.html": {
+      "fingerprint": "e6969818f62e9f9a73e8ef0c479f57517fd43c0c540f2e7019e1bf44391ed446",
+      "outputs": {
+        "pt": "f205675dc3458b84ddffc2b5dfb26835d3c6f3bcbeb48c69d03cba5641025221",
+        "es": "7cf44d254ea6b19017c83308a570d3aba9041cd4ad69bf10a4a0906b75dcef97",
+        "fr": "f20629f788a49753e5f4ff1da938a8f1407c349dd0d5d51cca76d3078e541860"
+      },
+      "manual_conflicts": []
+    },
+    "immigration.html": {
+      "fingerprint": "1cf1858e2ffae0d221866ad16227482a2b141bea23f421cc01dafe36bd4af890",
+      "outputs": {
+        "pt": "171b45038ed3c2f9cac155591d4d40209a506c82abcc64594b49fa6323e5de51",
+        "es": "876226eafd223a67cd26533939b0ae116c2fc40f36fd8436642ff1aff6d981be",
+        "fr": "5a3e5f32cc07a9671843a503bd9c83e1dd7e3d90ccea89171641140d8cc1daaa"
+      },
+      "manual_conflicts": []
+    },
+    "residency.html": {
+      "fingerprint": "5e129e23946f939fade574beaaa03271505ff8f704bcf226143809a1892ac743",
+      "outputs": {
+        "pt": "00820f9d9ba483e899c834e139731bed38517fceb1b67da2e9c25eceb6fee9a2",
+        "es": "bc239645dc310b3803b0b2d924ada0c0ae323516ff82601875e298a04adc82db",
+        "fr": "fda6661551091212a67cbccc6924dd496f6e10a0fbc9671c3031c9638ff1f58c"
+      },
+      "manual_conflicts": []
+    }
+  },
+  "partials": {}
+}

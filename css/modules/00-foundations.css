@@ -1,0 +1,404 @@
+/*
+  Monique Fernandes - 2026 Global Design System
+  Premium, mobile-first burgundy + gold theme
+*/
+
+:root {
+  --utility-bar-height: 72px;
+
+  --wine-950: #221d22;
+  --wine-900: #30272e;
+  --wine-850: #40333b;
+  --wine-800: #55404c;
+  --wine-700: #6a4c5d;
+
+  --gold-500: #be9a58;
+  --gold-400: #d4b374;
+  --gold-300: #e6c996;
+  --gold-200: #f2ddba;
+
+  --cream-100: #f8f0e2;
+  --cream-200: #ecdcc4;
+
+  --ink-050: #fffcf6;
+  --ink-100: #fdf8f0;
+  --ink-200: #f0e2c8;
+  --ink-300: #d7c5a7;
+  --ink-copy: #f5e8d2;
+  --ink-subtle: #e2cdab;
+
+  --whatsapp-700: #0b6b3a;
+  --whatsapp-600: #128c4a;
+  --whatsapp-500: #25d366;
+  --whatsapp-400: #33e374;
+  --whatsapp-text: #ffffff;
+
+  --line-strong: rgba(212, 179, 116, 0.46);
+  --line-soft: rgba(212, 179, 116, 0.2);
+  --glass: rgba(255, 245, 227, 0.05);
+  --glass-strong: rgba(255, 245, 227, 0.08);
+
+  --radius-sm: 0.7rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.4rem;
+  --radius-pill: 999px;
+
+  --space-2xs: 0.4rem;
+  --space-xs: 0.64rem;
+  --space-sm: 0.9rem;
+  --space-md: 1.2rem;
+  --space-lg: 1.6rem;
+  --space-xl: 2.2rem;
+  --section-space: clamp(3.4rem, 7vw, 6.4rem);
+
+  --ease-premium: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-premium-soft: cubic-bezier(0.25, 0.9, 0.3, 1);
+  --motion-fast: 180ms;
+  --motion-base: 320ms;
+  --motion-slow: 560ms;
+  --shadow-1: 0 8px 24px rgba(0, 0, 0, 0.28);
+  --shadow-2: 0 18px 42px rgba(0, 0, 0, 0.4);
+  --shadow-luxury: 0 24px 54px rgba(0, 0, 0, 0.42);
+  --shadow-gold-soft: 0 18px 36px rgba(212, 179, 116, 0.16);
+  --transition-fast: var(--motion-fast) var(--ease-premium-soft);
+  --transition-base: var(--motion-base) var(--ease-premium);
+
+  --font-body: 'Source Sans 3', 'Manrope', 'Poppins', sans-serif;
+  --font-head: 'Cormorant Garamond', 'Playfair Display', serif;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --utility-bar-height: 60px;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--utility-bar-height) + 6.2rem);
+}
+
+body {
+  margin: 0;
+  padding-top: var(--utility-bar-height);
+  min-height: 100vh;
+  overflow-x: hidden;
+  background:
+    radial-gradient(1200px 600px at 8% -5%, rgba(148, 92, 120, 0.28), transparent 60%),
+    radial-gradient(900px 500px at 98% 2%, rgba(118, 95, 124, 0.24), transparent 60%),
+    linear-gradient(180deg, #332b33, #29232a 46%, #221f24);
+  color: var(--ink-100);
+  font-family: var(--font-body);
+  font-size: clamp(1rem, 0.96rem + 0.14vw, 1.08rem);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  opacity: 0.08;
+  background-image:
+    linear-gradient(115deg, rgba(255, 235, 197, 0.26) 0, rgba(255, 235, 197, 0) 35%),
+    repeating-linear-gradient(90deg, rgba(255, 229, 182, 0.08) 0 1px, transparent 1px 42px);
+}
+
+html,
+body,
+p,
+li,
+small,
+label,
+input,
+textarea,
+select,
+button {
+  font-family: var(--font-body);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.logo-text {
+  font-family: var(--font-head);
+  letter-spacing: 0.015em;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+
+p,
+li,
+small {
+  color: var(--ink-copy);
+  line-height: 1.72;
+  overflow-wrap: anywhere;
+}
+
+small,
+.small {
+  color: var(--ink-subtle);
+  font-size: 0.93em;
+}
+
+a {
+  color: var(--gold-300);
+  text-decoration: none;
+  text-underline-offset: 0.17em;
+  text-decoration-thickness: 0.075em;
+  transition: color var(--transition-fast), opacity var(--transition-fast), transform var(--transition-fast);
+}
+
+a:hover,
+a:focus {
+  color: #f6e3bf;
+}
+
+a:focus-visible,
+button:focus-visible,
+.btn:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--gold-300);
+  outline-offset: 2px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+html:not(.aos-ready) [data-aos] {
+  opacity: 1 !important;
+  transform: none !important;
+  transition: none !important;
+}
+
+svg,
+video,
+canvas,
+table {
+  max-width: 100%;
+}
+
+pre,
+code,
+kbd,
+samp {
+  overflow-wrap: anywhere;
+}
+
+.skip-to-content {
+  position: absolute;
+  top: -120px;
+  left: 0.75rem;
+  z-index: 1200;
+  border-radius: 0.5rem;
+  background: #f6e2be;
+  color: #22120c;
+  padding: 0.55rem 0.85rem;
+  font-weight: 700;
+}
+
+.skip-to-content:focus {
+  top: 0.5rem;
+}
+
+.site-header.fixed-top {
+  top: var(--utility-bar-height);
+}
+
+.reviews-ticker-section {
+  padding: 0.5rem 0 0.75rem;
+}
+
+.reviews-ticker-shell {
+  margin: 0 auto;
+  width: min(1400px, calc(100% - 1.5rem));
+  border: 1px solid rgba(212, 179, 116, 0.36);
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(24, 9, 14, 0.95), rgba(49, 14, 24, 0.95));
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.26), inset 0 1px 0 rgba(255, 239, 207, 0.12);
+  overflow: hidden;
+}
+
+.reviews-ticker-marquee {
+  position: relative;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.reviews-ticker-track {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.7rem;
+  padding: 0.58rem 0;
+  will-change: transform;
+  animation: reviewsTickerScroll 320s linear infinite;
+}
+
+.reviews-ticker-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.48rem;
+  color: #f2e3c5;
+  font-size: 0.86rem;
+}
+
+.reviews-ticker-stars {
+  color: #dfbc79;
+  font-size: 0.76rem;
+  letter-spacing: 0.08em;
+  opacity: 0.95;
+}
+
+.reviews-ticker-text {
+  color: #f4e8cf;
+}
+
+.reviews-ticker-author {
+  color: #d5b273;
+  font-weight: 600;
+}
+
+@keyframes reviewsTickerScroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.reviews-ticker-luxury .reviews-ticker-track {
+  animation-duration: 360s;
+  animation-timing-function: linear;
+  animation-direction: normal;
+}
+
+.reviews-experience-section {
+  padding: 1rem 0 0.8rem;
+}
+
+.reviews-showcase-shell {
+  border: 1px solid rgba(212, 179, 116, 0.34);
+  border-radius: 1.35rem;
+  padding: clamp(1.2rem, 2vw, 1.65rem);
+  background:
+    radial-gradient(110% 140% at 0% 0%, rgba(217, 181, 118, 0.12), transparent 48%),
+    linear-gradient(140deg, rgba(24, 9, 14, 0.94), rgba(40, 12, 20, 0.9));
+  box-shadow: 0 20px 42px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 239, 207, 0.1);
+}
+
+.reviews-showcase-kicker {
+  margin: 0;
+  color: #d8b678;
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.reviews-showcase-title {
+  margin: 0.3rem 0 0.2rem;
+  color: #f7e7c8;
+  font-size: clamp(1.25rem, 1.05rem + 0.7vw, 1.9rem);
+  line-height: 1.15;
+}
+
+.reviews-showcase-subtitle {
+  margin: 0 0 0.9rem;
+  color: #ead8b8;
+  font-size: 0.93rem;
+}
+
+.reviews-showcase-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.reviews-showcase-ticker-wrap {
+  display: none;
+}
+
+.reviews-showcase-card {
+  border: 1px solid rgba(212, 179, 116, 0.28);
+  border-radius: 1rem;
+  padding: 0.95rem 0.95rem 0.9rem;
+  background: linear-gradient(180deg, rgba(17, 8, 12, 0.62), rgba(12, 6, 8, 0.48));
+  transition: transform var(--transition-base), border-color var(--transition-base), box-shadow var(--transition-base),
+    background var(--transition-base);
+}
+
+.reviews-showcase-card:hover,
+.reviews-showcase-card:focus-within {
+  transform: translateY(-3px);
+  border-color: rgba(230, 201, 150, 0.42);
+  box-shadow: 0 18px 34px rgba(0, 0, 0, 0.26);
+  background: linear-gradient(180deg, rgba(22, 11, 16, 0.72), rgba(14, 7, 10, 0.54));
+}
+
+.reviews-showcase-stars {
+  color: #dfbc79;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+}
+
+.reviews-showcase-text {
+  margin: 0.45rem 0 0.5rem;
+  color: #f1e3c7;
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
+.reviews-showcase-author {
+  margin: 0;
+  color: #d5b273;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.reviews-showcase-ticker-wrap .reviews-ticker-shell {
+  width: 100%;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .reviews-ticker-track {
+    gap: 1.15rem;
+    animation-duration: 240s;
+  }
+
+  .reviews-ticker-item {
+    font-size: 0.78rem;
+  }
+
+  .reviews-ticker-luxury .reviews-ticker-track {
+    animation-duration: 280s;
+  }
+
+  .reviews-showcase-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .reviews-showcase-ticker-wrap {
+    margin-top: 0.8rem;
+  }
+}
+

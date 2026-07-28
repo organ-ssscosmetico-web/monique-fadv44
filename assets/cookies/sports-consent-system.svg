@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" role="img" aria-labelledby="title desc">
+<title id="title">PulseClub Cookie assets</title><desc id="desc">Original local cookie asset for the PulseClub static portfolio site.</desc>
+<rect width="960" height="640" fill="#ffffff"/>
+<path d="M0 164 C180 74 300 304 480 224 S780 124 960 204" fill="none" stroke="#111111" stroke-width="18" opacity=".86"/>
+<path d="M80 520 H880" stroke="#f4f4f4" stroke-width="2" opacity=".22"/><path d="M120 88 H840 M120 148 H640 M120 208 H760" stroke="#f4f4f4" stroke-width="10" opacity=".16"/>
+<g transform="translate(90 280)"><rect width="330" height="210" rx="14" fill="#fff" opacity=".86" stroke="#111111" stroke-width="3"/><circle cx="66" cy="68" r="28" fill="#ff3d00"/><circle cx="138" cy="68" r="28" fill="#c8c8c8"/><circle cx="210" cy="68" r="28" fill="#111111"/><path d="M52 145 H278 M52 176 H218" stroke="#f4f4f4" stroke-width="12" opacity=".38"/></g>
+<g transform="translate(500 252)"><rect width="320" height="250" rx="24" fill="#f4f4f4" opacity=".92"/><path d="M40 182 L104 126 L160 156 L224 72 L284 116" fill="none" stroke="#ff3d00" stroke-width="12" stroke-linejoin="round"/><path d="M40 62 H280 M40 102 H180 M40 218 H250" stroke="#fff" stroke-width="8" opacity=".28"/></g>
+<text x="90" y="92" font-family="Inter,Arial,sans-serif" font-size="32" font-weight="800" fill="#f4f4f4">Cookie assets</text>
+<text x="820" y="600" font-family="monospace" font-size="18" fill="#111111" opacity=".86">44</text>
+</svg>

@@ -1,0 +1,30 @@
+{
+  "id": "44-sports",
+  "reference": "/run/media/code/Storage/GitHub/ashtra/portfolio/demo-sites/44-sports",
+  "pageCount": 5479,
+  "design": {
+    "premiumDirection": "A fitness site with athlete-scale hero, program cards, coach proof, schedule filters, and membership CTAs",
+    "brandMood": "active community",
+    "buyerPsychology": "progress and belonging",
+    "typography": {
+      "display": "\"Arial Narrow\", Arial, sans-serif",
+      "body": "Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "accent": "\"Palatino Linotype\", Palatino, serif",
+      "summary": "\"Arial Narrow\" display with Inter body and \"Palatino Linotype\" accent labels"
+    },
+    "colorPsychology": "palette and contrast selected for progress and belonging",
+    "layoutArchetype": "Athletic product-program system",
+    "density": "spacious",
+    "shapeLanguage": "Performance program cards",
+    "surfaceMaterial": "Sport retail with bold hero imagery, black-white contrast, and direct product/program CTAs",
+    "imageSystem": "Athletes, training spaces, shoes, performance metrics",
+    "interactionModel": "Big sport campaign hero",
+    "ctaStyle": "Primary-reference CTA hierarchy using Join Class",
+    "pricingStyle": "membership cards",
+    "resourceStyle": "Primary-reference resource rhythm",
+    "mobileMenuStyle": "Primary-reference mobile navigation",
+    "cookieStyle": "Primary-reference compact consent",
+    "legalStyle": "Primary-reference plain legal notes"
+  },
+  "independent": true
+}

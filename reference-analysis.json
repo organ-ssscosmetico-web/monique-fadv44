@@ -1,0 +1,17 @@
+{
+  "id": "44-abercrombie-kent",
+  "reference": "https://www.abercrombiekent.com/",
+  "mode": "expedition",
+  "distinctiveDirection": "expedition luxury",
+  "palette": {
+    "accent": "#b6925d",
+    "ink": "#20201e",
+    "paper": "#f3eee5"
+  },
+  "originalImplementation": true,
+  "languages": [
+    "en"
+  ],
+  "englishSourcePageCount": 1362,
+  "physicalPageCount": 5479
+}

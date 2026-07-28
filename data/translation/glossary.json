@@ -1,0 +1,44 @@
+{
+  "pt": {
+    "Lawyer": "Advogada",
+    "Attorney": "Advogada",
+    "Consultation": "Consulta",
+    "Immigration": "Imigracao",
+    "Family Law": "Direito de Familia",
+    "Civil Law": "Direito Civil",
+    "Human Rights": "Direitos Humanos",
+    "Citizenship": "Cidadania",
+    "Residency": "Residencia",
+    "Visa": "Visto",
+    "Book Consultation": "Agendar Consulta",
+    "Contact": "Contato"
+  },
+  "es": {
+    "Lawyer": "Abogada",
+    "Attorney": "Abogada",
+    "Consultation": "Consulta",
+    "Immigration": "Inmigracion",
+    "Family Law": "Derecho de Familia",
+    "Civil Law": "Derecho Civil",
+    "Human Rights": "Derechos Humanos",
+    "Citizenship": "Ciudadania",
+    "Residency": "Residencia",
+    "Visa": "Visa",
+    "Book Consultation": "Reservar Consulta",
+    "Contact": "Contacto"
+  },
+  "fr": {
+    "Lawyer": "Avocate",
+    "Attorney": "Avocate",
+    "Consultation": "Consultation",
+    "Immigration": "Immigration",
+    "Family Law": "Droit de la famille",
+    "Civil Law": "Droit civil",
+    "Human Rights": "Droits humains",
+    "Citizenship": "Citoyennete",
+    "Residency": "Residence",
+    "Visa": "Visa",
+    "Book Consultation": "Reserver une consultation",
+    "Contact": "Contact"
+  }
+}
